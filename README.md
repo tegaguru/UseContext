@@ -1,16 +1,7 @@
-# React + Vite
+# React Context API
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+I learnt about the context Api. It was invented to stop prop drilling in a situation where you are trying to share values within deeply nested levels of component without passing props through each level of component.
 
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Here there are two major components which are the;
+Provider component - This is the one that holds the state values. Where you wrap your children component in. You get to use the createContext function and then pass the value you want to share in the Context.Provider.
+Consumer component - This can be any of the deeply nested child that wants to share the values with the parent component. Here you use the useContext hook to consume the value that is being shared in that context.
