@@ -1,5 +1,5 @@
 import React, {useContext} from 'react'
-import { UserContext } from './ComponentA';
+import { UserContext } from './App';
 import ComponentD from "./ComponentD";
 function ComponentC(){
     const user = useContext(UserContext);
